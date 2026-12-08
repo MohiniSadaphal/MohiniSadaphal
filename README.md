@@ -6,7 +6,7 @@
 
 ## 🚀 About Me
 
-🎓 2nd Year B.Tech Student — **Computer Science & Engineering (AI/ML)**  
+🎓 3rd Year B.Tech Student — **Computer Science & Engineering (AI/ML)**  
 🏫 Sanjivani University, Kopargaon  
 🌍 On a mission to build **AI solutions that create real-world impact**  
 🧠 Currently exploring **Agentic AI, Machine Learning & Deep Learning**  
